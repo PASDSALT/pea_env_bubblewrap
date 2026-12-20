@@ -73,8 +73,8 @@ Add `:pea` and `:pea_env_bubblewrap` to your `mix.exs` dependencies:
 ```elixir
 def deps do
   [
-    {:pea, github: "PASDSALT/pea", tag: "v0.1.0"},
-    {:pea_env_bubblewrap, github: "PASDSALT/pea_env_bubblewrap", tag: "v0.1.0"}
+    {:pea, "~> 0.1.1"},
+    {:pea_env_bubblewrap, "~> 0.1.1"}
   ]
 end
 ```
@@ -117,7 +117,7 @@ Pass options—such as `:setup`, `:read_only`, `:read_write`, `:vcs`, or `:netwo
 :ok = Pea.stop_session(session)
 ```
 
-See Pea's [Environments](https://github.com/PASDSALT/pea/blob/v0.1.0/guides/topics/environments.md) and [How to run a session in an env](https://github.com/PASDSALT/pea/blob/v0.1.0/guides/howtos/how-to-run-a-session-in-an-env.md) guides for more on session environments and sharing an env with subagents.
+See Pea's [Environments](https://github.com/PASDSALT/pea/blob/v0.1.1/guides/topics/environments.md) and [How to run a session in an env](https://github.com/PASDSALT/pea/blob/v0.1.1/guides/howtos/how-to-run-a-session-in-an-env.md) guides for more on session environments and sharing an env with subagents.
 
 ### Run the test suite
 
@@ -142,5 +142,5 @@ The MIT License covers Pea.Env.Bubblewrap's original code, tests, examples, and 
 
 Mix fetches dependencies separately, each under its own license:
 
-- **Runtime:** [pea](https://github.com/PASDSALT/pea) (MIT, pinned at `v0.1.0`) and [nimble_options](https://hex.pm/packages/nimble_options) (Apache 2.0), along with Pea's Hex dependencies.
+- **Runtime:** [pea](https://github.com/PASDSALT/pea) (MIT, `~> 0.1.1`) and [nimble_options](https://hex.pm/packages/nimble_options) (Apache 2.0), along with Pea's Hex dependencies.
 - **Development and test:** [credo](https://hex.pm/packages/credo) (MIT), [dialyxir](https://hex.pm/packages/dialyxir) (Apache 2.0), and [ex_doc](https://hex.pm/packages/ex_doc) (Apache 2.0).

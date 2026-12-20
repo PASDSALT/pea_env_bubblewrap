@@ -4,7 +4,15 @@ defmodule PeaEnvBubblewrap.MixProject do
   def project do
     [
       app: :pea_env_bubblewrap,
-      version: "0.1.0",
+      version: "0.1.1",
+      description:
+        "Run Pea session commands and file operations in Linux environments built with Bubblewrap.",
+      source_url: "https://github.com/PASDSALT/pea_env_bubblewrap",
+      package: [
+        licenses: ["MIT"],
+        links: %{"GitHub" => "https://github.com/PASDSALT/pea_env_bubblewrap"},
+        files: ~w(lib mix.exs README.md LICENSE .formatter.exs examples)
+      ],
       elixir: "~> 1.20",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
@@ -26,7 +34,7 @@ defmodule PeaEnvBubblewrap.MixProject do
 
   defp deps do
     [
-      {:pea, github: "PASDSALT/pea", tag: "v0.1.0"},
+      {:pea, "~> 0.1.1"},
       {:nimble_options, "~> 1.1"},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
@@ -52,6 +60,7 @@ defmodule PeaEnvBubblewrap.MixProject do
   defp docs do
     [
       main: "readme",
+      source_ref: "v0.1.1",
       extras: ["README.md"]
     ]
   end
