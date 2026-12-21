@@ -4,14 +4,17 @@ defmodule PeaEnvBubblewrap.MixProject do
   def project do
     [
       app: :pea_env_bubblewrap,
-      version: "0.1.1",
+      version: "0.2.0",
       description:
         "Run Pea session commands and file operations in Linux environments built with Bubblewrap.",
       source_url: "https://github.com/PASDSALT/pea_env_bubblewrap",
       package: [
         licenses: ["MIT"],
-        links: %{"GitHub" => "https://github.com/PASDSALT/pea_env_bubblewrap"},
-        files: ~w(lib mix.exs README.md LICENSE .formatter.exs examples)
+        links: %{
+          "GitHub" => "https://github.com/PASDSALT/pea_env_bubblewrap",
+          "Changelog" => "https://github.com/PASDSALT/pea_env_bubblewrap/blob/main/CHANGELOG.md"
+        },
+        files: ~w(lib mix.exs README.md CHANGELOG.md LICENSE .formatter.exs examples)
       ],
       elixir: "~> 1.20",
       start_permanent: Mix.env() == :prod,
@@ -34,7 +37,7 @@ defmodule PeaEnvBubblewrap.MixProject do
 
   defp deps do
     [
-      {:pea, "~> 0.1.1"},
+      {:pea, "~> 0.2.0"},
       {:nimble_options, "~> 1.1"},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
@@ -60,8 +63,8 @@ defmodule PeaEnvBubblewrap.MixProject do
   defp docs do
     [
       main: "readme",
-      source_ref: "v0.1.1",
-      extras: ["README.md"]
+      source_ref: "v0.2.0",
+      extras: ["README.md", "CHANGELOG.md"]
     ]
   end
 

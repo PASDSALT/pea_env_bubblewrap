@@ -30,7 +30,7 @@ try do
   end
 
   [] = File.ls!(Path.join(cache, "sessions"))
-  model = Pea.Model.new(Pea.API.LlamaCpp, "qwen3-8b")
+  model = Pea.Model.new(Pea.API.LocalMessages, "qwen3-8b")
   {:ok, session} = Pea.start_session(model: model, root: root, env: driver)
   :ok = Pea.stop_session(session)
   [] = File.ls!(Path.join(cache, "sessions"))
